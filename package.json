@@ -1,0 +1,16 @@
+{
+  "name": "get-random-secret",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "gen-random-secret.js",
+  "scripts": {
+    "generate": "node gen-random-secret",
+    "gen": "node gen-random-secret"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^12.9.4"
+  }
+}
